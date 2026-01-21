@@ -1,0 +1,1 @@
+For the settings and login views, I just created simple grid based screens with text boxes and buttons to login, create an account, or change account details. As of now they have no functionality.

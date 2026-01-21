@@ -1,0 +1,2 @@
+## Jonah Hoffman
+For navigation of the gui, I used Avalonia's view locator(found here https://docs.avaloniaui.net/docs/concepts/view-locator), with the main window as a frame to hold each view. The content of the main window is held by the variable _contentViewModel, and replacing this var with any of our view models will show that view. each view model has a property that holds the view instances, so when a new instance is created it is passed the instances of the views that can be navigated to from that view.

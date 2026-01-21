@@ -1,0 +1,1 @@
+For the splash screen I created a simple view/view model(SplashScreenView) that just holds an image bound to a file in the assets of the project and plays an audio file from the same source. To get audio to play I used the LibVLCSharp library. A media player is created and bound to the audido file and then played when the splash screen appears.
